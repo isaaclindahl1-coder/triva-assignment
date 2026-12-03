@@ -30,6 +30,8 @@ def main():
                 print(f"Incorrect. The correct answer was {rec["correct_answer"]}")
                 awnsd_wrng = awnsd_wrng + 1
     prct_score = (awnsd_cor / total_q) * 100
+    print("You just finished the triva!!!")
+    print("Amount of questions: 5")
     print(f"Questions awnsered correctly: {awnsd_cor}")
     print(f"Questions awnsered wrong: {awnsd_wrng}")
     print(f"Your precentage score: {prct_score}%")
@@ -53,8 +55,6 @@ def player_resp(max=4):
 if __name__ == "__main__":
     main()
     # def display_stats():
-    print("You just finished the triva!!!")
-    print("Amount of questions: 5")
     # if awnsd_cor == 5:
     #     print("WOW! Great goob!")
     # elif awnsd_cor == 4:
